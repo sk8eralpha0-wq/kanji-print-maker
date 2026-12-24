@@ -1,0 +1,9 @@
+strokes.json は KanjiVG の書き順データから、このアプリで使う字だけを取り出し、座標を小数1桁に丸めたものです。
+
+KanjiVG
+Copyright (C) 2009-2013 Ulrich Apel
+http://kanjivg.tagaini.net
+Creative Commons Attribution-Share Alike 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+
+strokes.json も同じ CC BY-SA 3.0 で配布します。
